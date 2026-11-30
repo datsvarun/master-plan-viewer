@@ -190,8 +190,8 @@
       "zoom": 12
     },
     {
-      "name": "Mumbai City",
-      "cogUrl": "https://pub-5d7a831c335c4d83b8b0f8ebe750e175.r2.dev/City-Tiles/Mumbai_Final_COG.tif",
+      "name": "Mumbai DP 1967",
+      "cogUrl": "https://pub-5d7a831c335c4d83b8b0f8ebe750e175.r2.dev/City-Tiles/DP1967_Mumbai_COG_0.5m_3857_webp.tif",
       "center": [
         72.8777,
         19.076
@@ -199,8 +199,26 @@
       "zoom": 12
     },
     {
-      "name": "Mumbai DP 1967",
-      "cogUrl": "https://pub-5d7a831c335c4d83b8b0f8ebe750e175.r2.dev/City-Tiles/DP1967_Mumbai_COG_0.5m_3857_webp.tif",
+      "name": "Mumbai DP 1991",
+      "cogUrl": "https://pub-5d7a831c335c4d83b8b0f8ebe750e175.r2.dev/City-Tiles/DP1991_Mumbai_COG_0.5m_3857_webp.tif",
+      "center": [
+        72.8777,
+        19.076
+      ],
+      "zoom": 12
+    },
+    {
+      "name": "Mumbai DP 1991 (CTS)",
+      "cogUrl": "https://pub-5d7a831c335c4d83b8b0f8ebe750e175.r2.dev/City-Tiles/DP1991_CTS_Mumbai_COG_0.5m_3857_webp.tif",
+      "center": [
+        72.8777,
+        19.076
+      ],
+      "zoom": 12
+    },
+    {
+      "name": "Mumbai DP 2034",
+      "cogUrl": "https://pub-5d7a831c335c4d83b8b0f8ebe750e175.r2.dev/City-Tiles/DP2034_Mumbai_COG_0.5m_3857_webp.tif",
       "center": [
         72.8777,
         19.076
